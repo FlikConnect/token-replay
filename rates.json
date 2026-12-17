@@ -1,0 +1,7 @@
+{
+  "model": "example-chat",
+  "rates": [
+    {"name": "Seller-A", "input": 1, "cached": 0.8, "output": 4},
+    {"name": "Seller-B", "input": 2, "cached": 0.1, "output": 4}
+  ]
+}
