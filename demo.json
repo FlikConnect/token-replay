@@ -1,0 +1,24 @@
+{
+  "data": [{
+    "id": "example-chat",
+    "type": "text",
+    "peers": [
+      {
+        "peerId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "serviceId": "example-chat",
+        "type": "text",
+        "inputUsdPerMillion": 1,
+        "cachedInputUsdPerMillion": 0.8,
+        "outputUsdPerMillion": 4
+      },
+      {
+        "peerId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "serviceId": "example-chat",
+        "type": "text",
+        "inputUsdPerMillion": 2,
+        "cachedInputUsdPerMillion": 0.1,
+        "outputUsdPerMillion": 4
+      }
+    ]
+  }]
+}
