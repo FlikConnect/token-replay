@@ -1,5 +1,7 @@
 # Token Replay
 
+**[Try Token Replay in your browser →](https://flikconnect.com/token-replay)** No installation required.
+
 **When does a higher input price give you a lower bill?** Compare the same text workload across providers with and without prompt caching. Bring three token counts and a rate card, or use an AntSeed catalog.
 
 Runs locally with Node.js 22.16+ and no dependencies. No prompt logs, API keys, wallet or network access needed.
